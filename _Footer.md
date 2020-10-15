@@ -1,2 +1,1 @@
-**Manuel Puchades Rodríguez**
-Master Cloud Apps - URJC 2020
+**Manuel Puchades Rodríguez** - URJC 2020
