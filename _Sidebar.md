@@ -1,2 +1,2 @@
-![(https://www.codeurjc.es/mastercloudapps/)](https://www.codeurjc.es/img/assets/logo-dark.png)
+![](https://www.codeurjc.es/img/assets/logo-dark.png)
 
