@@ -1,7 +1,7 @@
-# Enunciado:
-Enunciado de la práctica de Arquitectura, Diseño y Calidad Software
+Práctica de Arquitectura, Diseño y Calidad Software:
+Desarrollo evolutivo de una funcionalidad aplicando progresivamente los conceptios vistos en clase.
 
-## Descripción: [Mastermind](https://en.wikipedia.org/wiki/Mastermind_(board_game))
+## Descripción de la funcionalidad: [Mastermind](https://en.wikipedia.org/wiki/Mastermind_(board_game))
 
 ## Modelo de Dominio: [Requisitos](https://github.com/manupuchades/urjc-adcs/wiki/Requisitos)
 
