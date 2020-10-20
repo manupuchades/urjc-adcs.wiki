@@ -2,8 +2,8 @@
 ## Modelo de dominio ([link](#modelo))
 
 ## Versiones ([link](#versiones))
-### [release/v1.0](#release/v1.0)
-### [release/v1.1](#release/v1.1)
+* [release/v1.0](#release/v1.0)
+* [release/v1.1](#release/v1.1)
 
 # <a name="modelo">Modelo de dominio
 ![Domain model](https://github.com/manupuchades/urjc-adcs/blob/master/docs/modelo_de_dominio.png)
