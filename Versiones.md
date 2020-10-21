@@ -39,3 +39,8 @@ _Los diagramas no se corresponden con la realidad, la herramienta está indispon
 ### <a name="release/v2.2">release/v2.2
 * `Diagrama de clases`
 ![Class Diagram v2.2](https://github.com/manupuchades/urjc-adcs/blob/release/v2.2/docs/class-diagram.png)
+
+## <a name="patrones">Patrones de diseño
+### <a name="release/v3.0">release/v3.0
+* `Diagrama de clases`
+![Class Diagram v3.0](https://github.com/manupuchades/urjc-adcs/blob/release/v3.0/docs/class-diagram.png)
