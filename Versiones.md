@@ -9,7 +9,7 @@ _Los diagramas no se corresponden con la realidad, la herramienta está indispon
 > * [release/v2.1](#release/v2.1)
 > * [release/v2.2](#release/v2.2)
 
-### Patrones de diseño ([link](#patrones))
+### Patrones de diseño ([link](#patrones)) (TODO)
 > * [release/v3.0](#release/v3.0)
 > *...
 
