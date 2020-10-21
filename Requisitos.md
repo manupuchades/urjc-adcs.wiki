@@ -6,7 +6,7 @@
 > * [release/v1.0](#release/v1.0)
 > * [release/v1.1](#release/v1.1)
 
-2. [Versión Básica Ampliada](#ampliada)
+2. [Versión Básica Ampliada](#ampliada) (FIXME)
 > * [release/v2.0](#release/v2.0)
 > * [release/v2.1](#release/v2.1)
 > * [release/v2.2](#release/v2.2)
