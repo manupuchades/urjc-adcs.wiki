@@ -88,7 +88,7 @@ _Los diagramas no se corresponden con la realidad, la herramienta está indispon
 ## <a name="avanzada">Avanzada
 **Descripción:** El jugador puede deshacer y rehacer movimientos efectuados previamente.
 * ### <a name="release/v3.0">release/v3.0
-**Descripción:** El jugador determina al inicio de la partida si el código secreto es generado por la máquina o por un usuario.
+**Descripción:** Versión internacionalizada. Los mensajes de la aplicación han sido extraidos a ficheros de propiedades externos.
 
 `Diagrama de actores y casos de uso`
 
