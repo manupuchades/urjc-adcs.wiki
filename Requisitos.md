@@ -99,7 +99,7 @@ _Los diagramas no se corresponden con la realidad, la herramienta está indispon
 ![Activity Diagram v3.0](https://github.com/manupuchades/urjc-adcs/blob/release/v3.0/docs/activity-diagram.png)
 
 * ### <a name="release/v3.1">release/v3.1
-**Descripción:** El jugador tiene la posibilidad de dehacer movimientos realizados, o rehacer un movimiento dehecho.
+**Descripción:** El jugador tiene la posibilidad de deshacer movimientos realizados, o rehacer un movimiento deshecho previamente.
 
 `Diagrama de actores y casos de uso`
 
