@@ -12,7 +12,7 @@ _Los diagramas no se corresponden con la realidad, la herramienta está indispon
 > * [release/v2.1](#release/v2.1)
 > * [release/v2.2](#release/v2.2)
 
-2. [Versión Avanzada](#avanzada) (FIXME)
+3. [Versión Avanzada](#avanzada) (FIXME)
 _Los diagramas no se corresponden con la realidad, la herramienta está indisponible_
 > * [release/v3.0](#release/v3.0)
 > * [release/v3.1](#release/v3.1)
