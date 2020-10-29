@@ -12,6 +12,11 @@ _Los diagramas no se corresponden con la realidad, la herramienta está indispon
 > * [release/v2.1](#release/v2.1)
 > * [release/v2.2](#release/v2.2)
 
+2. [Versión Avanzada](#avanzada) (FIXME)
+_Los diagramas no se corresponden con la realidad, la herramienta está indisponible_
+> * [release/v3.0](#release/v3.0)
+> * [release/v3.1](#release/v3.1)
+> * [release/v3.2](#release/v3.2)
 ***
 
 # <a name="modelo">Modelo de dominio
@@ -79,3 +84,38 @@ _Los diagramas no se corresponden con la realidad, la herramienta está indispon
 `Diagrama de actividad`
 
 ![Activity Diagram v2.2](https://github.com/manupuchades/urjc-adcs/blob/release/v2.2/docs/activity-diagram.png)
+
+## <a name="avanzada">Avanzada
+**Descripción:** El jugador puede deshacer y rehacer movimientos efectuados previamente.
+* ### <a name="release/v3.0">release/v3.0
+**Descripción:** El jugador determina al inicio de la partida si el código secreto es generado por la máquina o por un usuario.
+
+`Diagrama de actores y casos de uso`
+
+![Use Case Diagram v3.0](https://github.com/manupuchades/urjc-adcs/blob/release/v3.0/docs/use-case-diagram.png)
+
+`Diagrama de actividad`
+
+![Activity Diagram v3.0](https://github.com/manupuchades/urjc-adcs/blob/release/v3.0/docs/activity-diagram.png)
+
+* ### <a name="release/v3.1">release/v3.1
+**Descripción:** El jugador determina al inicio de la partida si los intentos son generados por la máquina o por un usuario.
+
+`Diagrama de actores y casos de uso`
+
+![Use Case Diagram v3.0](https://github.com/manupuchades/urjc-adcs/blob/release/v3.1/docs/use-case-diagram.png)
+
+`Diagrama de actividad`
+
+![Activity Diagram v3.0](https://github.com/manupuchades/urjc-adcs/blob/release/v3.1/docs/activity-diagram.png)
+
+* ### <a name="release/v3.2">release/v3.2
+**Descripción:** Reestructuración del código, sin cambios en la funcionalidad. (ver [Versiones](https://github.com/manupuchades/urjc-adcs/wiki/Versiones))
+
+`Diagrama de actores y casos de uso`
+
+![Use Case Diagram v3.2](https://github.com/manupuchades/urjc-adcs/blob/release/v3.2/docs/use-case-diagram.png)
+
+`Diagrama de actividad`
+
+![Activity Diagram v3.2](https://github.com/manupuchades/urjc-adcs/blob/release/v3.2/docs/activity-diagram.png)
